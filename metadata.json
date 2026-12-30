@@ -1,0 +1,6 @@
+{
+  "name": "PropScript",
+  "description": "Convert raw property project details into strictly accurate, ready-to-send WhatsApp real estate promotional messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
